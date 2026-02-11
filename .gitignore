@@ -1,0 +1,31 @@
+# .NET build output
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet
+*.nupkg
+**/[Pp]ackages/*
+
+# VS Code
+.vscode/
+
+# JetBrains Rider
+.idea/
+
+# macOS
+.DS_Store
+
+# Claude Code
+.claude/
+
+# Markdown files 
+*.md
+
+# App secrets (don't commit connection strings with passwords)
+appsettings.Development.json
